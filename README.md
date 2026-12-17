@@ -2,6 +2,18 @@
 
 一个用于 **LSPosed** 的最小 Android 模块，强制在小米运动健康（`com.mi.health`）中放开“解锁手机”入口的支持判断。
 
+## 下载
+
+最新成品 APK：
+
+- [UnlockPhoneHook-v1.0.0.apk](releases/UnlockPhoneHook-v1.0.0.apk)
+
+SHA256：
+
+```text
+db97a5b8728c5a79c80cdda9390087a7b832966b85c8a81659a32f1a1e9eac49
+```
+
 ## Hook 目标
 
 作用域：`com.mi.health`
